@@ -17,13 +17,22 @@
                 position: fixed;
                 bottom: 20px;
                 right: 20px;
-                width: 500px;
-                height: 281px;
+                width: 380px;
+                height: 214px;
                 z-index: 1000;
                 box-shadow: 0 10px 25px rgba(0,0,0,0.4);
                 border-radius: 8px;
                 overflow: hidden;
             }
+
+            @media screen and (max-width: 600px) {
+    .video-floating {
+        width: 280px;
+        height: 158px;
+        right: 10px;
+        bottom: 10px;
+    }
+}
 
             .video-floating video {
                 width: 100%;
